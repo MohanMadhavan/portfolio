@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width:device-width, initial-scale=1.0">
+        <title>Under Construction</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../style.css">
+        <script href="../script.js"></script>
+        
+        <style>
+            .coming-soon {
+                min-height:100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                padding: 2rem;
+            }
+
+            .status-emoji {
+                font-size: 4rem;
+                margin-bottom:0.5rem;
+            }
+
+            .coming-soon h1 {
+                margin-bottom: 1rem;
+            }
+
+            .status-text {
+                max-width: 480px;
+                color: var(--muted);
+                margin-bottom:2rem;
+            }
+
+            .back-button {
+                background-color: #141414;
+                color:#fff;
+                padding: 0.75rem 1.5rem;
+                text-decoration: none;
+                font-weight: 600;
+                transition: opacity 0.2s ease;
+                border-radius: 4rem;
+            }
+
+            .back-btn:hover {
+                opacity: 0.9;
+            }
+        </style>
+    </head>
+
+    <body>
+        <main class="coming-soon">
+            <p class="status-emoji">🚧</p>
+            <h1>Still brewing...</h1>
+            <p class="status-text">
+                This live demo is currently fighting with a missing semicolon in production.
+            </p>
+            <a href="../index.html" class="back-button">
+                ← Take me back to safety
+            </a>
+        </main>
+    </body>
+</html>

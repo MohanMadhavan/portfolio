@@ -19,8 +19,8 @@
             <nav>
                 <a href="#project">Projects</a>
                 <a href="#skill">Skills</a>
-                <a href="about">About</a>
-                <a href="contact">Contact</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
             </nav>
             <button role="switch" id="theme-toggle">Mode switch</button>
         </header>
@@ -38,12 +38,13 @@
                         A full-stack &#43; AI Engineer passionate about turning ideas into powerful applications.
                     </p>
 
-                    <button href="#project">Explore Projects</button>
-                    <button href="about">Connect Now</button>
+                    <a href="#project"><button>Explore Projects</button></a>
+                    <a href="#about" ><button >Connect Now</button></a>
                 </div>
 
                 <div>
-                    <img src="website-logo.png" alt="Mohan M Potrait">
+                    <img src="images/image-light-mode.png" alt="Mohan M Potrait" id="img-light">
+                    <img src="images/image-dark-mode.png" alt="Mohan M Potrait" id="img-dark">
                 </div>
             </section>
 
@@ -58,6 +59,10 @@
                             <li>Sci-Kit Learn</li>
                             <li>CNN</li>
                         </ul>
+                        <div class="project-link">
+                            <a href="https://github.com/MohanMadhavan" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="templates/coming-soon.html" target="_blank" rel="noopener noreferrer">Live demo</a>
+                        </div>
                     </article>
                     <article>
                         <h3>Placement Readiness</h3>
@@ -68,10 +73,24 @@
                             <li>PostgresDB</li>
                             <li>Redis</li>
                         </ul>
+                        <div class="project-link">
+                            <a href="https://github.com/MohanMadhavan" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="templates/coming-soon.html" target="_blank" rel="noopener noreferrer">Live demo</a>
+                        </div>
                     </article>
                     <article>
                         <h3>Farmer marketplace</h3>
                         <p>A place for farmers to sell and buy quality goods</p>
+                        <ul>
+                            <li>React</li>
+                            <li>Fastify</li>
+                            <li>MongoDB</li>
+                            <li>Redis</li>
+                        </ul>
+                        <div class="project-link">
+                            <a href="https://github.com/MohanMadhavan" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="templates/coming-soon.html" target="_blank" rel="noopener noreferrer">Live demo</a>
+                        </div>
                     </article>
                 </div>
             </section>
@@ -116,12 +135,17 @@
         </main>
 
         <footer id="contact">
-            <h4>Have a Project in mind ? </h4>
-            <a href="mailto:mohanmadhavan@hotmail.com">Email</a>
-            <a href="https://www.linkedin.com/in/mohanmadhavanx/" target="_blank">LinkedIn</a>
-            <a href="https://www.github.com/MohanMadhavan" target="_blank">GitHub</a>
-            <a href="https://www.x.com/MohanMadhavan" target="_blank">X formerly Twitter</a>
-            <a href="#top">Back to top</a>
+            <div>
+                <h4>Have a project in mind?</h4>
+            </div>
+
+            <div class="footer-links">
+                <a href="mailto:mohanmadhavan@hotmail.com">Email</a>
+                <a href="https://www.linkedin.com/in/mohanmadhavanx/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.github.com/MohanMadhavan" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.x.com/MohanMadhavan" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+                <a href="#top">Back to top ↑</a>
+            </div>
         </footer>
     </body>
 </html>
