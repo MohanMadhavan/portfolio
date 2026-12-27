@@ -1,0 +1,151 @@
+:root {
+    --bg :#FAF7F2;
+    --surface:#FFFFFF;
+    --text:#2C221E;
+    --muted:#6B5E57;
+    --accent:#D96B27;
+    --border:#E5DDD0;
+    --bg-muted:#F3EFE6;
+}
+
+[theme="dark"] {
+    --bg:#141414;
+    --surface:#1E1E1E;
+    --text:#F5F2EB;
+    --muted:#A8A29A;
+    --accent:#E6B34B;
+    --border:#2E2E2E;
+    --bg-muted:#1A1A1A;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding : 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans",sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg);
+    color:var(--text);
+    transform: scale(1);
+    transition:background-color 0.3s ease, transform 0.2s ease-out;
+}
+
+h1,h2,h3 {
+    font-family: "Space Grotest", sans-serif;
+    letter-spacing: -1px;
+}
+
+h1 {
+    font-size: clamp(2.5rem,5vw,4.5rem);
+    line-height:1.1;
+    letter-spacing:-2px;
+}
+section {
+    max-width: 1100px;
+    margin:0 auto;
+    padding: 4rem 1.5rem;
+}
+
+header {
+    display : flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(12px);
+    background-color: var(--border);
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+    text-decoration: none;
+    color:var(--text);
+    transform:scale(1);
+    transition: color 0.3s ease, transform 0.3s ease-out;
+}
+
+nav a:hover {
+    color:var(--accent);
+    text-decoration:none;
+}
+
+#theme-toggle {
+    background-color: var(--surface);
+    border:1px solid var(--border);
+    border-radius:999px;
+    cursor: pointer;
+}
+
+#hero {
+    display : flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:3rem;
+}
+
+#hero img {
+    width:300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:1.5rem;
+}
+
+article {
+    background-color: var(--surface);
+    border:1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-wrap:wrap;
+    gap: 0.5rem;
+}
+
+.skill-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap:0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.skill-box {
+    background-color: var(--surface);
+    border:1px solid var(--border);
+    border-radius: 8px;
+    padding:0.5rem 1rem;
+    font-weight: 500;
+}
+
+.skill-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.skill-bottom p {
+    border : 2px solid var(--border);
+
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    border-top:1px solid var(--border);
+}
